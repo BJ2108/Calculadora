@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="div-container">
+        <div id="calc-container">
+            <div action="" id="calc-form">
+                <input id="calc-panel" type="text" maxlength="20">
+                <div class="botones">
+                    <button class="calc-button rojo" onclick="borrarUltimo()">⌦</button>
+                    <button class="calc-button rojo" onclick="resetear()" >AC</button>
+                    <button class="calc-button" onclick="porcentaje()">%</button>
+                    <button class="calc-button operacion" onclick="agregar('/')">÷</button>
+                </div>
+                <div class="botones">
+                    <button class="calc-button" onclick="agregar('7')">7</button>
+                    <button class="calc-button" onclick="agregar('8')">8</button>
+                    <button class="calc-button" onclick="agregar('9')">9</button>
+                    <button class="calc-button operacion" onclick="agregar('*')">x</button>
+                </div>
+                <div class="botones">
+                    <button class="calc-button" onclick="agregar('4')">4</button>
+                    <button class="calc-button" onclick="agregar('5')">5</button>
+                    <button class="calc-button" onclick="agregar('6')">6</button>
+                    <button class="calc-button operacion" onclick="agregar('-')">-</button>
+                </div>
+                <div class="botones">
+                    <button class="calc-button" onclick="agregar('1')">1</button>
+                    <button class="calc-button" onclick="agregar('2')">2</button>
+                    <button class="calc-button" onclick="agregar('3')">3</button>
+                    <button class="calc-button operacion" onclick="agregar('+')">+</button>
+                </div>
+                <div class="botones">
+                    <button class="calc-button" onclick="agregar('0')">0</button>
+                    <button class="calc-button" onclick="agregar('00')">00</button>
+                    <button class="calc-button" onclick="agregar('.')">.</button>
+                    <button class="calc-button resultado" onclick="calcular()">=</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
